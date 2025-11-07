@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: smart-e-commerce
+
+  profile:
+    active: local
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/db
+    username: admin
+    password: admin
